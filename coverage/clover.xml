@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1759668335174" clover="3.2.0">
-  <project timestamp="1759668335174" name="All files">
-    <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1" elements="10" coveredelements="10" complexity="0" loc="5" ncloc="5" packages="1" files="1" classes="1"/>
+<coverage generated="1759669369354" clover="3.2.0">
+  <project timestamp="1759669369354" name="All files">
+    <metrics statements="6" coveredstatements="6" conditionals="4" coveredconditionals="4" methods="3" coveredmethods="3" elements="13" coveredelements="13" complexity="0" loc="6" ncloc="6" packages="1" files="2" classes="2"/>
     <file name="health.js" path="/Users/artemgavrilov/Desktop/Учеба/netology course 1/react/homework3/ClearFunctions/src/js/health.js">
       <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
       <line num="2" count="7" type="cond" truecount="2" falsecount="0"/>
       <line num="3" count="2" type="stmt"/>
-      <line num="5" count="5" type="cond" truecount="2" falsecount="0"/>
-      <line num="6" count="3" type="stmt"/>
-      <line num="8" count="2" type="stmt"/>
+      <line num="6" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="7" count="3" type="stmt"/>
+      <line num="10" count="2" type="stmt"/>
+    </file>
+    <file name="heroes.js" path="/Users/artemgavrilov/Desktop/Учеба/netology course 1/react/homework3/ClearFunctions/src/js/heroes.js">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <line num="2" count="8" type="stmt"/>
     </file>
   </project>
 </coverage>
